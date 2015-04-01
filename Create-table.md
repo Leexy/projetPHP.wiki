@@ -47,6 +47,6 @@ CREATE TABLE ship_hits (
     ship_id INTEGER NOT NULL,
     PRIMARY KEY (id),
     FOREIGN KEY (ship_id) REFERENCES ships(id),
-    UNIQUE KEY (x,y,ship_id),
+    UNIQUE KEY (x,y,ship_id)
 ) ENGINE=InnoDB AUTO_INCREMENT=0 DEFAULT CHARSET=utf8;
 ```
