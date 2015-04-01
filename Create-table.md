@@ -31,7 +31,7 @@ CREATE TABLE ships (
     size INTEGER NOT NULL,
     x INTEGER NOT NULL,
     y INTEGER NOT NULL,
-    orientation ENUM(HORIZONTAL,VERTICAL) NOT NULL,
+    orientation ENUM('HORIZONTAL','VERTICAL') NOT NULL,
     user_id INTEGER NOT NULL,
     game_id INTEGER NOT NULL,
     PRIMARY KEY (id),
